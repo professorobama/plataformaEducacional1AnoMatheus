@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="EducaPlay Kids: plataforma educativa responsiva em HTML5, CSS3 e JavaScript com 5 disciplinas e 250 questões." />
+  <meta name="theme-color" content="#7c4dff" />
+  <title>EducaPlay Kids | Plataforma Educativa</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Pular para o jogo</a>
+
+  <div class="screen-decor" aria-hidden="true">
+    <span>⭐</span>
+    <span>🔢</span>
+    <span>📚</span>
+    <span>🧪</span>
+    <span>💻</span>
+    <span>✨</span>
+  </div>
+
+  <header class="topbar" aria-label="Cabeçalho da plataforma">
+    <button id="backBtn" class="round-button hidden" type="button" aria-label="Voltar" title="Voltar">←</button>
+
+    <div class="brand" aria-label="EducaPlay Kids">
+      <div class="brand__mascot" aria-hidden="true">🦉</div>
+      <div class="brand__text">
+        <strong>EducaPlay Kids</strong>
+        <span>Aprender brincando em qualquer tela</span>
+      </div>
+    </div>
+
+    <div class="topbar__actions">
+      <button id="reportBtn" class="round-button" type="button" aria-label="Abrir relatório" title="Relatório">📊</button>
+      <button id="fullscreenBtn" class="round-button" type="button" aria-label="Tela cheia" title="Tela cheia">⛶</button>
+      <button id="soundBtn" class="round-button" type="button" aria-label="Sons e voz ativados" title="Som e voz">🔊</button>
+    </div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="footer">
+    <p>Desenvolvido por Jailson Costa dos Santos <br> Pai do Matheus Guilherme Cabral dos Santos 2026</p>
+    <span class="footer__dot" aria-hidden="true">•</span>
+    <button id="resetBtn" class="text-button" type="button">Reiniciar progresso</button>
+  </footer>
+
+  <script src="js/game-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
